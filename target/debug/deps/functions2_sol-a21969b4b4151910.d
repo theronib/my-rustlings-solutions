@@ -1,0 +1,5 @@
+/Users/macbookpro/Desktop/Studying/University/Lessons/Fourth Year/Rust/Rustling/kma_rustlang_course_2025_Yaroslav_Baranivskyi/rustlings/target/debug/deps/functions2_sol-a21969b4b4151910.d: solutions/02_functions/functions2.rs
+
+/Users/macbookpro/Desktop/Studying/University/Lessons/Fourth Year/Rust/Rustling/kma_rustlang_course_2025_Yaroslav_Baranivskyi/rustlings/target/debug/deps/libfunctions2_sol-a21969b4b4151910.rmeta: solutions/02_functions/functions2.rs
+
+solutions/02_functions/functions2.rs:

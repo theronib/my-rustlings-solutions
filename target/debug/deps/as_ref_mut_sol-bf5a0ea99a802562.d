@@ -1,0 +1,5 @@
+/Users/macbookpro/Desktop/Studying/University/Lessons/Fourth Year/Rust/Rustling/kma_rustlang_course_2025_Yaroslav_Baranivskyi/rustlings/target/debug/deps/as_ref_mut_sol-bf5a0ea99a802562.d: solutions/23_conversions/as_ref_mut.rs
+
+/Users/macbookpro/Desktop/Studying/University/Lessons/Fourth Year/Rust/Rustling/kma_rustlang_course_2025_Yaroslav_Baranivskyi/rustlings/target/debug/deps/libas_ref_mut_sol-bf5a0ea99a802562.rmeta: solutions/23_conversions/as_ref_mut.rs
+
+solutions/23_conversions/as_ref_mut.rs:

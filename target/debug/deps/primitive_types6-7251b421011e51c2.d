@@ -1,0 +1,5 @@
+/Users/macbookpro/Desktop/Studying/University/Lessons/Fourth Year/Rust/Rustling/kma_rustlang_course_2025_Yaroslav_Baranivskyi/rustlings/target/debug/deps/primitive_types6-7251b421011e51c2.d: exercises/04_primitive_types/primitive_types6.rs
+
+/Users/macbookpro/Desktop/Studying/University/Lessons/Fourth Year/Rust/Rustling/kma_rustlang_course_2025_Yaroslav_Baranivskyi/rustlings/target/debug/deps/libprimitive_types6-7251b421011e51c2.rmeta: exercises/04_primitive_types/primitive_types6.rs
+
+exercises/04_primitive_types/primitive_types6.rs:

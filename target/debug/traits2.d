@@ -1,0 +1,1 @@
+/Users/macbookpro/Desktop/Studying/University/Lessons/Fourth\ Year/Rust/Rustling/kma_rustlang_course_2025_Yaroslav_Baranivskyi/rustlings/target/debug/traits2: /Users/macbookpro/Desktop/Studying/University/Lessons/Fourth\ Year/Rust/Rustling/kma_rustlang_course_2025_Yaroslav_Baranivskyi/rustlings/exercises/15_traits/traits2.rs

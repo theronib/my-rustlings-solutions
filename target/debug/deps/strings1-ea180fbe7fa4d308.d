@@ -1,0 +1,5 @@
+/Users/macbookpro/Desktop/Studying/University/Lessons/Fourth Year/Rust/Rustling/kma_rustlang_course_2025_Yaroslav_Baranivskyi/rustlings/target/debug/deps/strings1-ea180fbe7fa4d308.d: exercises/09_strings/strings1.rs
+
+/Users/macbookpro/Desktop/Studying/University/Lessons/Fourth Year/Rust/Rustling/kma_rustlang_course_2025_Yaroslav_Baranivskyi/rustlings/target/debug/deps/libstrings1-ea180fbe7fa4d308.rmeta: exercises/09_strings/strings1.rs
+
+exercises/09_strings/strings1.rs:

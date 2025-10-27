@@ -1,0 +1,5 @@
+/Users/macbookpro/Desktop/Studying/University/Lessons/Fourth Year/Rust/Rustling/kma_rustlang_course_2025_Yaroslav_Baranivskyi/rustlings/target/debug/deps/iterators1-ad1d277ca4123272.d: exercises/18_iterators/iterators1.rs
+
+/Users/macbookpro/Desktop/Studying/University/Lessons/Fourth Year/Rust/Rustling/kma_rustlang_course_2025_Yaroslav_Baranivskyi/rustlings/target/debug/deps/libiterators1-ad1d277ca4123272.rmeta: exercises/18_iterators/iterators1.rs
+
+exercises/18_iterators/iterators1.rs:
